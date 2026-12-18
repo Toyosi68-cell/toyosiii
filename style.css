@@ -1,0 +1,83 @@
+*{
+  margin: 0;
+   padding: 0;
+  font-family: crete Round;
+}
+.logo-setion{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+.logo-text{
+  display: flex;
+  flex-direction: column;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+  width: 30px;
+  height: 30px;
+  border-radius: 50px;
+  background-color: rgb(255, 200, 0);
+  color: black ;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nav{
+  display: flex;
+  background: rgb(33, 33, 112);
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+
+.hero{
+  height: 40vh;
+  background: linear-gradient(135deg, #171764, #0b4d35);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-badge{
+  padding: 2px 9.5px;
+  background-color: rgb(255, 200, 0);
+  width: fit-content;
+  color: black;
+  border-radius: 6px;
+}
+
+.hero-text {
+  font-size: 35px;
+}
+
+.fixtures {
+  background-color: rgb(209, 209, 240);
+  height: 100vhs;
+  padding: 20px 30px;
+}
+
+.fix-left{
+      width: 60%;
+      height: 80vh;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgb(1, 17, 54);
+}
+
+.fix-right{
+    width: 35%;
+}
+
+.nex-fix{
+  width: 100%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgb(16, 43, 11);
+}
